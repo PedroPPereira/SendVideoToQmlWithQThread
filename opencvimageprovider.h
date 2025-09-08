@@ -6,11 +6,11 @@
 #include <QImage>
 #include <QQuickImageProvider>
 
-class OpencvImageProvider : public QObject, public QQuickImageProvider
+class OpencvImageProvider : public QQuickImageProvider
 {
     Q_OBJECT
 public:
-    OpencvImageProvider(QObject *parent = nullptr);
+    OpencvImageProvider();
 
     QImage requestImage(const QString &id, QSize *size, const QSize &requestedSize) override;
 
